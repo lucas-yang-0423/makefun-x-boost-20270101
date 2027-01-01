@@ -4,6 +4,8 @@ Boost make.fun's newest posts on X
 
 [![make.fun badge](https://make.fun/badge/boost-x-daily-20261231-2000.svg)](https://make.fun/bounty/boost-x-daily-20261231-2000)
 
+![rank](https://make.fun/badge/boost-x-daily-20261231-2000/lucas-yang-0423/makefun-x-boost-20270101/rank.svg) ![reward](https://make.fun/badge/boost-x-daily-20261231-2000/lucas-yang-0423/makefun-x-boost-20270101/reward.svg)
+
 Bounty: [Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261231-2000)
 
 ## Posts
